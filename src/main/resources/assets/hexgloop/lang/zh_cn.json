@@ -369,5 +369,6 @@
     "hexcasting.action.hexgloop:frog_eat": "蛙仔就餐",
     "hexcasting.action.hexgloop:craft/hex_blade": "锻造咒术之剑",
     "hexcasting.action.hexgloop:craft/hex_pickaxe": "锻造咒术之镐",
-    "hexgloop.tooltip.pedestal.empty": "空"
+    "hexgloop.tooltip.pedestal.empty": "空",
+    "hexgloop.tooltip.energizer.connected": "%d 个方块"
 }

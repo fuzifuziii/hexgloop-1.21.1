@@ -420,7 +420,7 @@ public class HexGloopClient {
                     DUST_FORMAT.format(dustCount));
                     lines.add(new Pair<>(new ItemStack(HexItems.AMETHYST_DUST.get()), dustCmp));
                 }
-                lines.add(new Pair<>(new ItemStack(Items.WATER_BUCKET), Component.literal(energizer.getNumConnected() + " blocks")));
+                lines.add(new Pair<>(new ItemStack(Items.WATER_BUCKET), Component.translatable("hexgloop.tooltip.energizer.connected", energizer.getNumConnected())));
                 // lines.add(new Pair<>(energizer.getLatestResult(), Text.literal("Latest result")));
             }
         });

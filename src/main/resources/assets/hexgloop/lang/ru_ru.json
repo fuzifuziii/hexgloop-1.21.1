@@ -400,5 +400,6 @@
     "hexcasting.action.hexgloop:craft/casting_frog": "Обучить Жаби",
     "hexcasting.action.hexgloop:frog_eat": "Жаби снэк",
     "hexcasting.action.hexgloop:craft/hex_blade": "Сковать Рунный Клинок",
-    "hexcasting.action.hexgloop:craft/hex_pickaxe": "Сковать Рунную Кирку"
+    "hexcasting.action.hexgloop:craft/hex_pickaxe": "Сковать Рунную Кирку",
+    "hexgloop.tooltip.energizer.connected": "%d блоков"
 }

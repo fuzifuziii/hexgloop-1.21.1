@@ -400,5 +400,6 @@
     "hexcasting.action.hexgloop:craft/casting_frog": "Teach Frogi",
     "hexcasting.action.hexgloop:frog_eat": "Frogi Snack",
     "hexcasting.action.hexgloop:craft/hex_blade": "Forge Hex Blade",
-    "hexcasting.action.hexgloop:craft/hex_pickaxe": "Forge Hex Pickaxe"
+    "hexcasting.action.hexgloop:craft/hex_pickaxe": "Forge Hex Pickaxe",
+    "hexgloop.tooltip.energizer.connected": "%d blocks"
 }
