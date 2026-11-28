@@ -57,8 +57,7 @@ public class LabelMaker {
     public static boolean putLabel(ItemStack stack, CompoundTag labelNbt, int index){
         // found issue: we never give the stack the LABEL_SIZE_TAG
         // if(!stack.hasNbt() || !stack.getNbt().contains(LABEL_SIZE_TAG, NbtElement.INT_TYPE)) return false;
-        CompoundTag nbt = StackNBT.get(stack);
-        if(nbt == null) return false;
+        CompoundTag nbt = StackNBT.getOrEmpty(stack);
         if(!nbt.contains(LABELS_TAG, Tag.TAG_COMPOUND)){
             nbt.put(LABELS_TAG, new CompoundTag());
         }
